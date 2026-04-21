@@ -1,0 +1,44 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Learn HTML basics",
+      "description": "Study tags, forms, and semantic HTML",
+      "status": "completed",
+      "priority": "high",
+      "dueDate": "2026-04-15"
+    },
+    {
+      "id": 2,
+      "title": "Practice CSS Flexbox",
+      "description": "Build layouts using flexbox",
+      "status": "in-progress",
+      "priority": "medium",
+      "dueDate": "2026-04-22"
+    },
+    {
+      "id": 3,
+      "title": "Learn JavaScript fundamentals",
+      "description": "Cover variables, functions, loops, and DOM",
+      "status": "pending",
+      "priority": "high",
+      "dueDate": "2026-04-25"
+    },
+    {
+      "id": 4,
+      "title": "Build a To-Do App",
+      "description": "Create a simple CRUD app using JavaScript",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "2026-04-28"
+    },
+    {
+      "id": 5,
+      "title": "Deploy portfolio website",
+      "description": "Host site using GitHub Pages or Netlify",
+      "status": "pending",
+      "priority": "low",
+      "dueDate": "2026-05-01"
+    }
+  ]
+}
